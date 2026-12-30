@@ -1,5 +1,5 @@
 {% set name = "large_image_source_rasterio" %}
-{% set version = "1.37.0" %}
+{% set version = "1.37.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 83d2421016770d5be106460e9ed03e1c276ad15a174ad434bf81843edfaf49f2
+  sha256: 58e9b3bbd2fad7bf3cd7fdd0cf6e6415b45834e9af0999e1921dffc33cbea9f6
 
 build:
   noarch: python
